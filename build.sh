@@ -5,11 +5,14 @@ IFS=$'\n\t'
 
 echo "Building Aircraft Fuel and Range Management project..."
 
-cmake -S . -B build
+cmake -S . -B build -DBUILD_TESTING=ON
 
 cmake --build build -j
 
 echo "Build completed"
+
+echo "Running unit tests"
+(cd build && ctest --output-on-failure)
 
 echo "Starting application"
 

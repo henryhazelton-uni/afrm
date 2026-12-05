@@ -8,4 +8,4 @@ double calculateTotalFuelNeeded(const FlightData &flight);
 
 std::vector<FlightData> processFile(char *file);
 
-void testFuelCalculations(std::vector<FlightData> flights);
+void reportFuelStatus(std::vector<FlightData> flights);

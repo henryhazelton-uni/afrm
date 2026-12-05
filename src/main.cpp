@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
 
     auto flights = processFile(argv[1]);
 
-    testFuelCalculations(flights);
+    reportFuelStatus(flights);
 
     return 0;
 }

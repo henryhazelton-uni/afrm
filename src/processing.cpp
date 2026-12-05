@@ -142,7 +142,7 @@ std::vector<FlightData> processFile(char *file)
  * If the fuel loaded is less than the total fuel needed
  * then the flight is considered to not have enough fuel and the status is "insufficient"
  */
-void testFuelCalculations(std::vector<FlightData> flights)
+void reportFuelStatus(std::vector<FlightData> flights)
 {
 
     for (const auto &flight : flights)
