@@ -12,13 +12,13 @@ include(CTest)
 
 if(BUILD_TESTING)
     find_package(GTest REQUIRED)
-    add_executable(arfm_tests
+    add_executable(afrm_tests
         tests/processing_test.cpp
         src/processing.cpp)
-    target_include_directories(arfm_tests PRIVATE include)
-    target_compile_features(arfm_tests PRIVATE cxx_std_17)
-    target_link_libraries(arfm_tests PRIVATE GTest::Main)
+    target_include_directories(afrm_tests PRIVATE include)
+    target_compile_features(afrm_tests PRIVATE cxx_std_17)
+    target_link_libraries(afrm_tests PRIVATE GTest::Main)
 
     include(GoogleTest)
-    gtest_discover_tests(arfm_tests)
+    gtest_discover_tests(afrm_tests)
 endif()
